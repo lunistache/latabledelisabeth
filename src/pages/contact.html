@@ -1,0 +1,69 @@
+<!--
+title: Contact & réservation – Devis cheffe à domicile à Versailles | D'Elizia
+description: Demandez un devis pour une cheffe italienne à domicile, des planches gourmandes ou un atelier de cuisine à Versailles. Réponse rapide par e-mail ou au 07 87 88 47 34.
+nav: contact
+-->
+<!doctype html>
+<html lang="fr">
+<head>
+  {{head}}
+</head>
+<body>
+{{header}}
+
+<main id="contenu">
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <p class="eyebrow">Devis &amp; renseignements</p>
+        <h1 style="font-size: var(--step-3)">Parlons de <em>votre projet</em></h1>
+        <p class="muted">Pour un devis ou un renseignement, remplissez le formulaire ou contactez-moi directement. Je vous réponds dans les plus brefs délais.</p>
+        <ul class="contact-lines">
+          <li><span class="lbl">E-mail</span><a href="mailto:delizia.information@gmail.com">delizia.information@gmail.com</a></li>
+          <li><span class="lbl">Téléphone</span><a href="tel:+33787884734">07 87 88 47 34</a></li>
+          <li><span class="lbl">Zone d'intervention</span><span style="font-family:var(--serif);font-size:1.3rem">Versailles, Yvelines &amp; Paris</span></li>
+        </ul>
+        <div class="frame" style="aspect-ratio: 16/10"><pic src="pinza-citron" alt="Pinza au citron et tomates anciennes" sizes="(min-width: 960px) 440px, 90vw"></div>
+      </div>
+
+      <form class="form" data-contact-form data-endpoint="" data-mailto="delizia.information@gmail.com" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="f-prenom">Prénom <span class="req">*</span></label><input id="f-prenom" name="prenom" data-label="Prénom" autocomplete="given-name" required></div>
+          <div class="field"><label for="f-nom">Nom <span class="req">*</span></label><input id="f-nom" name="nom" data-label="Nom" autocomplete="family-name" required></div>
+          <div class="field"><label for="f-email">E-mail <span class="req">*</span></label><input id="f-email" name="email" type="email" data-label="E-mail" autocomplete="email" required></div>
+          <div class="field"><label for="f-tel">Téléphone <span class="req">*</span></label><input id="f-tel" name="telephone" type="tel" data-label="Téléphone" autocomplete="tel" required></div>
+          <div class="field">
+            <label for="f-presta">Que souhaitez-vous réserver ?</label>
+            <select id="f-presta" name="prestation" data-label="Prestation">
+              <option value="">Choisir…</option>
+              <option>Cuisine du quotidien</option>
+              <option>Recevoir chez soi</option>
+              <option>Planches gourmandes</option>
+              <option>Atelier cuisine</option>
+              <option>Pâtes fraîches</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-nb">Nombre de personnes</label><input id="f-nb" name="personnes" type="number" min="1" max="200" inputmode="numeric" data-label="Nombre de personnes"></div>
+          <div class="field"><label for="f-date">Date de l'événement <span class="req">*</span></label><input id="f-date" name="date" type="date" data-label="Date" required></div>
+          <div class="field"><label for="f-heure">Heure</label><input id="f-heure" name="heure" type="time" data-label="Heure"></div>
+          <div class="field full"><label for="f-adresse">Adresse</label><input id="f-adresse" name="adresse" data-label="Adresse" autocomplete="street-address"></div>
+          <div class="field full"><label for="f-regimes">Régimes ou allergies alimentaires</label><input id="f-regimes" name="regimes" data-label="Régimes / allergies" placeholder="Végétarien, sans gluten, portions enfants…"></div>
+          <div class="field full"><label for="f-msg">Votre projet, vos questions</label><textarea id="f-msg" name="message" data-label="Message"></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+        <div class="form-foot">
+          <small>Vos informations servent uniquement à répondre à votre demande. <a href="mentions-legales.html#confidentialite">En savoir plus</a>.</small>
+          <button class="btn" type="submit">Envoyer ma demande</button>
+        </div>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+{{footer}}
+</body>
+</html>

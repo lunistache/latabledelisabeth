@@ -1,0 +1,217 @@
+{
+ "bocaux-repas": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "boulettes-ragu": {
+  "w": 682,
+  "h": 837,
+  "sizes": [
+   480
+  ]
+ },
+ "planche-charcuterie": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elisabeth-cuisine-pro": {
+  "w": 973,
+  "h": 1607,
+  "sizes": [
+   480,
+   960
+  ]
+ },
+ "ravioli-tomates": {
+  "w": 640,
+  "h": 802,
+  "sizes": [
+   480
+  ]
+ },
+ "pate-fraiche": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "pinza-citron": {
+  "w": 4032,
+  "h": 3024,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "ravioli-plaque": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elisabeth-potager": {
+  "w": 1164,
+  "h": 1800,
+  "sizes": [
+   480,
+   960
+  ]
+ },
+ "legumes-printemps": {
+  "w": 741,
+  "h": 672,
+  "sizes": [
+   480
+  ]
+ },
+ "elisabeth-marche": {
+  "w": 2266,
+  "h": 4018,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "atelier-enfant-gnocchi": {
+  "w": 1201,
+  "h": 1600,
+  "sizes": [
+   480,
+   960
+  ]
+ },
+ "citrons-sicile": {
+  "w": 1991,
+  "h": 3718,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "caponata": {
+  "w": 3072,
+  "h": 4096,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "risotto-gorgonzola-endive": {
+  "w": 3072,
+  "h": 4096,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "caprier-salina": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "sicile-tete-de-maure": {
+  "w": 4025,
+  "h": 2758,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "soupe-orge": {
+  "w": 3072,
+  "h": 4096,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "mains-sfoglina": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "repas-semaine": {
+  "w": 3024,
+  "h": 3948,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "tartinades": {
+  "w": 4032,
+  "h": 3024,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "brochettes-caprese": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elisabeth-capucines": {
+  "w": 2250,
+  "h": 3000,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elisabeth-atelier": {
+  "w": 1170,
+  "h": 2532,
+  "sizes": [
+   480,
+   960
+  ]
+ },
+ "elisabeth-oliviers": {
+  "w": 2250,
+  "h": 3000,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ }
+}
