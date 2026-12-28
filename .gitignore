@@ -2,3 +2,6 @@ dist/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Photos et videos originales de Wix (trop lourdes pour Git)
+docs/wix-scrape/originaux/

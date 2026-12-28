@@ -213,5 +213,39 @@
    960,
    1600
   ]
+ },
+ "elisabeth-marche-blettes": {
+  "w": 3024,
+  "h": 4032,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "fusilli-boites": {
+  "w": 340,
+  "h": 492,
+  "sizes": [
+   340
+  ]
+ },
+ "planche-fleurs": {
+  "w": 4032,
+  "h": 3024,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "tagliatelle-sechage": {
+  "w": 3840,
+  "h": 5120,
+  "sizes": [
+   480,
+   960,
+   1600
+  ]
  }
 }

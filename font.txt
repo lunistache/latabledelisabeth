@@ -1,0 +1,7 @@
+ROSSO: HEX #9b283b | RGB 155 - 40 - 59
+VERDE: HEX #9ba246 | RGB 155 - 162 - 70
+NERO: HEX #1e1c19 | RGB 30 - 28 - 25
+
+Per i testi per i titoli Playfair Display: https://fonts.google.com/specimen/Playfair+Display
+
+Source Sans 3 https://fonts.google.com/specimen/Source+Sans+3
